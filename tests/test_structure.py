@@ -3,13 +3,27 @@
 import numpy as np
 import pytest
 
-from portfolio.optimize import (ledoit_wolf_shrinkage, min_variance_weights,
-                                sample_covariance, walk_forward)
-from structure.clustering import (adjusted_rand_index, average_linkage,
-                                  correlation_distance, cut_tree)
-from structure.rmt import (correlation_matrix, denoise_correlation, effective_bets,
-                           eigen_spectrum, marchenko_pastur_bounds, market_mode,
-                           significant_factors)
+from portfolio.optimize import (
+    ledoit_wolf_shrinkage,
+    min_variance_weights,
+    sample_covariance,
+    walk_forward,
+)
+from structure.clustering import (
+    adjusted_rand_index,
+    average_linkage,
+    correlation_distance,
+    cut_tree,
+)
+from structure.rmt import (
+    correlation_matrix,
+    denoise_correlation,
+    effective_bets,
+    eigen_spectrum,
+    marchenko_pastur_bounds,
+    market_mode,
+    significant_factors,
+)
 
 
 @pytest.fixture
