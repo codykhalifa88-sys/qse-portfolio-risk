@@ -1,0 +1,6 @@
+-r requirements.txt
+pytest>=8.0
+ruff>=0.6
+# Oracles only. scikit-learn's LedoitWolf and PCA are used to CHECK the
+# hand-rolled shrinkage and eigendecomposition, never at runtime.
+scikit-learn>=1.5
